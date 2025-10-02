@@ -6,21 +6,36 @@
     border-radius: 30px;
 }
 
-.text-300 {
-    color: rgb(206, 206, 206) !important;
+.blog .text-300 {
     font-family: sans-serif;
 }
+/* Color for paragraphs with .text-300 by theme */
+html[data-bs-theme="dark"] .blog .text-300 { color: rgb(206, 206, 206) !important; }
+html[data-bs-theme="light"] .blog .text-300 { color: #111111 !important; }
 
-p,
-a,
-li,
-ul,
-ol,
-b {
-    color: rgb(206, 206, 206) !important;
+.blog p,
+.blog a,
+.blog li,
+.blog ul,
+.blog ol,
+.blog b {
     font-size: 18px;
     line-height: 26px;
 }
+/* Theme-based body text color in blog */
+html[data-bs-theme="dark"] .blog p,
+html[data-bs-theme="dark"] .blog a,
+html[data-bs-theme="dark"] .blog li,
+html[data-bs-theme="dark"] .blog ul,
+html[data-bs-theme="dark"] .blog ol,
+html[data-bs-theme="dark"] .blog b { color: rgb(206, 206, 206) !important; }
+
+html[data-bs-theme="light"] .blog p,
+html[data-bs-theme="light"] .blog a,
+html[data-bs-theme="light"] .blog li,
+html[data-bs-theme="light"] .blog ul,
+html[data-bs-theme="light"] .blog ol,
+html[data-bs-theme="light"] .blog b { color: #111111 !important; }
 
 p {
     line-height: 30px;

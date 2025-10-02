@@ -116,6 +116,7 @@ export default function BlogDetails({ post, id }: any) {
                                         </div>
                                         <div className="col-lg-10 blog">
                                             <h1>{post.title}</h1>
+                                            
                                             <div
                                                 dangerouslySetInnerHTML={{
                                                     __html: addClassToParagraphs(htmlContent),
