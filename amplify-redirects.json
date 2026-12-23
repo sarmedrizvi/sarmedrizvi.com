@@ -1,0 +1,77 @@
+[
+  {
+    "source": "https://www.sarmedrizvi.com",
+    "target": "https://sarmedrizvi.com",
+    "status": "301"
+  },
+  {
+    "source": "/whatsapp-automation",
+    "target": "/services/sms-whatsapp-dm-agents/",
+    "status": "301"
+  },
+  {
+    "source": "/blog/5-surprising-truths-nobody-tells-you-about-building-a-full-saas-app",
+    "target": "/insights/",
+    "status": "301"
+  },
+  {
+    "source": "/blog/5-surprising-truths-nobody-tells-you-about-building-a-full-saas-app/",
+    "target": "/insights/",
+    "status": "301"
+  },
+  {
+    "source": "/blog/how-to-build-an-ai-agent-for-customer-support-with-no-code",
+    "target": "/insights/ai-agents-vs-chatbots-vs-automations/",
+    "status": "301"
+  },
+  {
+    "source": "/blog/how-to-build-an-ai-agent-for-customer-support-with-no-code/",
+    "target": "/insights/ai-agents-vs-chatbots-vs-automations/",
+    "status": "301"
+  },
+  {
+    "source": "/blog/how-self-learning-agents-are-redefining-customer-service-and-what-it-means-for-you",
+    "target": "/blog/revolutionizing-digital-experiences-the-future-of-ai-agents/",
+    "status": "301"
+  },
+  {
+    "source": "/blog/how-self-learning-agents-are-redefining-customer-service-and-what-it-means-for-you/",
+    "target": "/blog/revolutionizing-digital-experiences-the-future-of-ai-agents/",
+    "status": "301"
+  },
+  {
+    "source": "/blog/ai-chatbots-the-future-of-patient-care-in-healthcare",
+    "target": "/blog/how-ai-chatbots-are-reshaping-patient-care-in-medical-industry/",
+    "status": "301"
+  },
+  {
+    "source": "/blog/ai-chatbots-the-future-of-patient-care-in-healthcare/",
+    "target": "/blog/how-ai-chatbots-are-reshaping-patient-care-in-medical-industry/",
+    "status": "301"
+  },
+  {
+    "source": "/blog/10-MCP-Servers-you-can-use-in-2025",
+    "target": "/platforms/claude/",
+    "status": "301"
+  },
+  {
+    "source": "/blog/10-MCP-Servers-you-can-use-in-2025/",
+    "target": "/platforms/claude/",
+    "status": "301"
+  },
+  {
+    "source": "/blog/the-secret-to-24-7-ecommerce-support-across-every-platform",
+    "target": "/insights/ai-automation-examples-for-service-businesses/",
+    "status": "301"
+  },
+  {
+    "source": "/blog/the-secret-to-24-7-ecommerce-support-across-every-platform/",
+    "target": "/insights/ai-automation-examples-for-service-businesses/",
+    "status": "301"
+  },
+  {
+    "source": "/<*>",
+    "target": "/404.html",
+    "status": "404-200"
+  }
+]
