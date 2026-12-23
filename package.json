@@ -1,0 +1,19 @@
+{
+  "name": "sarmed-ai-implementation-site",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "dev": "node src/build.mjs && npx serve dist -p 3100",
+    "start": "npx serve dist -p 3101"
+  },
+  "dependencies": {
+    "gsap": "^3.13.0",
+    "marked": "^15.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.7",
+    "typescript": "^5.7.3"
+  }
+}
