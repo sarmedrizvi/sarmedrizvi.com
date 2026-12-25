@@ -363,6 +363,7 @@ export function bookPage() {
         <li>Bring one process: calls, leads, follow-ups or data entry</li>
         <li>I will tell you if AI is the right fix, and what it would take</li>
         <li>No pitch deck. If it is not a fit, I will say so</li>
+        <li>The call is $50. A full audit is $200 extra, only if you want one</li>
       </ul>
       <p class="t-small muted">Prefer email? <a class="link" href="mailto:${person.email}">${person.email}</a></p>
     </div>
@@ -375,7 +376,7 @@ export function bookPage() {
   return page({
     path: '/book/',
     title: 'Book a Strategy Call with Sarmed Rizvi | AI Implementation',
-    description: 'Book a 30-minute strategy call with AI implementation consultant Sarmed Rizvi to find the first workflow in your business to automate with AI.',
+    description: 'Book a $50, 30-minute strategy call with AI implementation consultant Sarmed Rizvi to find the first workflow in your business to automate with AI.',
     close: false,
     body,
     graph: [breadcrumbs(trail)],

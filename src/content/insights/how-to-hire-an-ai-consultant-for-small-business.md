@@ -64,7 +64,7 @@ Most AI consultants charge in one of three ways:
 
 On top of that come **running costs**: phone minutes, AI model usage and platform fees, usually a few cents per call or message. Ask for these per unit before you sign.
 
-At Impleko the strategy call is free, each build is scoped and priced as a fixed project, and running costs are passed through at cost.
+At Impleko the strategy call is $50, a full audit is $200 on top, each build is scoped and priced as a fixed project, and running costs are passed through at cost. My guide to [what an AI consultant costs](/insights/how-much-does-an-ai-consultant-cost/) has the market prices to compare.
 
 ## Consultant, agency, freelancer or do it yourself?
 
