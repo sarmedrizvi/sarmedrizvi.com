@@ -164,6 +164,8 @@ const oldPosts = [
   ['10-MCP-Servers-you-can-use-in-2025', '/platforms/claude/'],
   ['the-secret-to-24-7-ecommerce-support-across-every-platform', '/insights/ai-automation-examples-for-service-businesses/'],
 ];
+// Static hosts without server redirects (Amplify static): an instant redirect page at each old URL.
+for (const [f, t] of oldPosts) write(`/blog/${f}/`, `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="${site.url}${t}"><meta http-equiv="refresh" content="0; url=${t}"><meta name="robots" content="noindex"><script>location.replace(${JSON.stringify(t)})</script></head><body><a href="${t}">This article has moved</a></body></html>`, { noindex: true });
 // Vercel / other hosts: same redirects as JSON.
 fs.writeFileSync(path.join(out, 'vercel.json'), JSON.stringify({
   cleanUrls: true, trailingSlash: true,
