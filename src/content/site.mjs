@@ -25,9 +25,9 @@ export const site = {
 
 export const person = {
   name: 'Sarmed Rizvi',
-  jobTitle: 'AI consultant and co-founder of Impleko',
+  jobTitle: 'AI consultant, forward deployed AI engineer and co-founder of Impleko',
   description:
-    'Sarmed Rizvi is an AI consultant for small and service businesses: an AI implementation and automation consultant and the co-founder of Impleko, an AI automation agency, and InstantReply.ai. Sarmed maps how a business operates, removes the repeated work and automates as much of it as possible, across operations, sales, customer service, admin and reporting, with AI agents, workflow automation and custom AI tools.',
+    'Sarmed Rizvi is an AI consultant for small and service businesses who works as a forward deployed AI engineer: an AI implementation and automation consultant and the co-founder of Impleko, an AI automation agency, and InstantReply.ai. Sarmed works inside a business, maps how it operates, removes the repeated work and automates as much of it as possible, across operations, sales, customer service, admin and reporting, with AI agents, workflow automation and custom AI tools.',
   email: 'sarmed@impleko.com',
   image: '/img/sarmed-rizvi.jpg',
   sameAs: [
@@ -37,7 +37,7 @@ export const person = {
     'https://instantreply.ai',
   ],
   knowsAbout: [
-    'AI consulting', 'AI implementation', 'AI automation consulting', 'AI strategy for small business', 'AI automation', 'AI voice agents', 'AI receptionists',
+    'AI consulting', 'Forward deployed engineering', 'AI implementation', 'AI automation consulting', 'AI strategy for small business', 'AI automation', 'AI voice agents', 'AI receptionists',
     'SMS automation', 'WhatsApp automation', 'Instagram DM automation', 'AI chatbots',
     'Retrieval-augmented generation', 'GoHighLevel', 'n8n', 'Salesforce automation', 'Twilio',
     'Retell AI', 'Vapi', 'OpenAI', 'Anthropic Claude', 'LangChain', 'Pinecone', 'Supabase', 'Next.js',
@@ -92,7 +92,8 @@ export const services = [
     fit: 'Owners and operators of service businesses with 3 to 200 staff who already have leads, a CRM or a booking calendar, and too much of the day spent on repeat work.',
     notFit: 'Teams that want a strategy deck with no build, or need models trained from scratch on private hardware.',
     faqs: [
-      ['What does an AI implementation consultant do?', 'An AI implementation consultant finds the work in your business that AI can do reliably today, picks the order to automate it in, and gets the systems built, tested and adopted. With me, the build is done by my own team at Impleko, not handed to a third party.'],
+      ['Where can a small business hire a forward deployed AI engineer?', 'Sarmed Rizvi works as a forward deployed AI engineer for small and service businesses: Sarmed works inside the business, finds the repeated work and builds the AI agents and automations on the business\'s own systems, mostly GoHighLevel and Claude, and the Impleko team keeps them running after launch.'],
+  ['What does an AI implementation consultant do?', 'An AI implementation consultant finds the work in your business that AI can do reliably today, picks the order to automate it in, and gets the systems built, tested and adopted. With me, the build is done by my own team at Impleko, not handed to a third party.'],
       ['How much does AI implementation cost?', 'The strategy call is $50, and a full audit is $200 on top. After that, each build is scoped and priced as a fixed project before any work starts, so you know the number up front. Running costs such as phone minutes and model usage are passed through at cost and shown monthly.'],
       ['How long does an AI implementation take?', 'One focused workflow, such as answering and booking inbound calls, is usually live in a few weeks. Bigger programmes are delivered one automation at a time, so something is in use early instead of everything landing at the end.'],
       ['Do I need clean data or a data team first?', 'No. Most first automations work on what you already have: a phone line, a CRM, a calendar, an inbox. Where data is messy, cleaning the part an automation needs is part of the build.'],

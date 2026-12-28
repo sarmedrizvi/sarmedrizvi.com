@@ -25,7 +25,7 @@ export function home() {
     <p class="hx-notice hx-in" style="--d:0"><span class="cx-live__dot" aria-hidden="true"></span>50+ voice agents and chatbots built across 7 industries</p>
     <h1 id="hero-h" class="hx-h1" data-split>AI consultant for <span class="hx-rot" data-rotate='["clinics","law firms","real estate teams","insurers","service businesses"]'><span class="hx-rot__w">service businesses</span></span></h1>
     <div class="hx-aside">
-      <p class="hx-lead hx-in" style="--d:6">I map how your business runs, find the repeated work slowing your team down, and my team at Impleko automates as much of it as we can, from operations and sales to support, admin and reporting.</p>
+      <p class="hx-lead hx-in" style="--d:6">I work as a <a class="link" href="/forward-deployed-ai-engineer/">forward deployed AI engineer</a> inside your business: I find the repeated work slowing your team down, and my team at Impleko automates as much of it as we can, from operations and sales to support, admin and reporting.</p>
       <div class="btn-row hx-in" style="--d:8"><a class="btn btn--primary btn--glow" data-magnet ${book}>${site.primaryAction}${arrow}</a><a class="btn btn--ghost" href="/work/">See client work</a></div>
     </div>
   </div>

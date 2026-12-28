@@ -142,7 +142,7 @@ function footer({ close = true } = {}) {
         </div>
         ${col('Services', services.slice(0, 4).map(s => [`/services/${s.slug}/`, s.navName]))}
         ${col('Agents', [...services.slice(4).map(s => [`/services/${s.slug}/`, s.navName]), ['/white-label-ai-agents/', 'White label AI agents']])}
-        ${col('Company', [['/work/', 'Client work'], ['/platforms/', 'Platforms we build on'], ['/about/', 'About Sarmed'], ['/insights/', 'Insights'], ['/ai-readiness-assessment/', 'AI readiness scorecard']])}
+        ${col('Company', [['/work/', 'Client work'], ['/platforms/', 'Platforms we build on'], ['/about/', 'About Sarmed'], ['/forward-deployed-ai-engineer/', 'Forward deployed AI engineer'], ['/insights/', 'Insights'], ['/ai-readiness-assessment/', 'AI readiness scorecard']])}
         ${col('Elsewhere', site.elsewhere)}
       </div>
       <div class="footer__legal">

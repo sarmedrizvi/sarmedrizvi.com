@@ -223,16 +223,17 @@ ${w.quote ? `<section class="section" id="quote" aria-labelledby="quote-h">
 export function about() {
   const trail = [{ name: 'Home', path: '/' }, { name: 'About', path: '/about/' }];
   const faqs = [
-    ['Who is Sarmed Rizvi?', 'Sarmed Rizvi is an AI consultant and the co-founder of Impleko, an AI automation agency, and InstantReply.ai, an AI front desk for service businesses. Sarmed works with US clinics, insurers, law firms and real estate teams.'],
+    ['Who is Sarmed Rizvi?', 'Sarmed Rizvi is an AI consultant and forward deployed AI engineer, and the co-founder of Impleko, an AI automation agency, and InstantReply.ai, an AI front desk for service businesses. Sarmed works with US clinics, insurers, law firms and real estate teams.'],
+    ['Is Sarmed Rizvi a forward deployed engineer?', 'Sarmed works as a forward deployed AI engineer for small and service businesses: inside the client\'s workflows, building the AI agents and automations on the client\'s real systems, with the Impleko team running them after launch. Sarmed is independent and does not work for Anthropic, OpenAI or Palantir.'],
     ['What is Impleko?', 'Impleko is the AI automation agency Sarmed co-founded. Its team of about 15 builds and runs AI voice agents, messaging agents, chatbots, CRM automations and internal tools for service businesses.'],
-    ['Where does Impleko operate?', 'Impleko LLC is registered in St. Petersburg, Florida, and operates internationally, working with clients across time zones and covering US business hours.'],
+    ['Where does Impleko operate?', 'Impleko LLC is registered in St. Petersburg, Florida, works with US clients and covers US business hours.'],
   ];
   const body = `
 <section class="hero hero--inner" data-enter aria-labelledby="hero-h">
   <div class="wrap grid grid--middle">
     <div class="span-7 stack-5">
       ${crumbs(trail)}
-      <h1 id="hero-h" class="about-h1"><span class="about-h1__k"><span>AI implementation consultant</span><span class="about-h1__dot"> · </span><span>Co-founder of Impleko</span></span><span class="about-h1__n">Sarmed</span></h1>
+      <h1 id="hero-h" class="about-h1"><span class="about-h1__k"><span>AI consultant</span><span class="about-h1__dot"> · </span><span>Forward deployed AI engineer</span><span class="about-h1__dot"> · </span><span>Co-founder of Impleko</span></span><span class="about-h1__n">Sarmed</span></h1>
       <p class="t-lead">I help businesses optimize how they operate: we find the repeated work across the business and automate as much of it as we can, then keep it running. Clinics, insurers, law firms, real estate teams and agencies, mostly.</p>
       <div class="btn-row"><a class="btn btn--primary" ${book}>${site.primaryAction}${arrow}</a></div>
     </div>
@@ -271,8 +272,8 @@ export function about() {
 ${faqBlock(faqs, 'Questions about Sarmed and Impleko')}`;
   return page({
     path: '/about/',
-    title: 'About Sarmed Rizvi | AI Implementation Consultant, Founder of Impleko',
-    description: 'Sarmed Rizvi is an AI implementation consultant and co-founder of Impleko and InstantReply.ai, building AI voice agents and automations for US service businesses.',
+    title: 'About Sarmed Rizvi | AI Consultant & Forward Deployed AI Engineer',
+    description: 'Sarmed Rizvi is an AI consultant and forward deployed AI engineer, and co-founder of Impleko and InstantReply.ai, building AI voice agents and automations for US service businesses.',
     ogType: 'profile',
     body,
     graph: [breadcrumbs(trail), { '@type': 'ProfilePage', '@id': `${site.url}/about/#page`, url: `${site.url}/about/`, mainEntity: { '@id': `${site.url}/#person` } }, faqLd(faqs)],
@@ -384,6 +385,7 @@ export function bookPage() {
 }
 
 /* ---------------- white label AI agents ---------------- */
+import { fde } from '../content/fde.mjs';
 import { whiteLabel as wl } from '../content/whitelabel.mjs';
 export function whiteLabelPage() {
   const path = `/${wl.slug}/`;
@@ -449,6 +451,81 @@ ${faqBlock(wl.faqs, 'Questions about white label AI agents')}`;
         url: `${site.url}${path}`,
       },
       faqLd(wl.faqs),
+    ],
+  });
+}
+
+/* ---------------- forward deployed AI engineer ---------------- */
+
+export function fdePage() {
+  const path = `/${fde.slug}/`;
+  const trail = [{ name: 'Home', path: '/' }, { name: fde.navName, path }];
+  const c = fde.compare;
+  const body = `
+<section class="hero hero--inner hero--svc" data-enter aria-labelledby="hero-h">
+  <div class="wrap grid grid--middle">
+    <div class="span-6 stack-5">
+      ${crumbs(trail)}
+      <h1 id="hero-h">${esc(fde.h1)}</h1>
+      <p class="t-lead">${esc(fde.lead)}</p>
+      <div class="btn-row"><a class="btn btn--primary" ${book}>${site.primaryAction}${arrow}</a><a class="btn btn--secondary" href="#what">What the role is</a></div>
+    </div>
+    <div class="span-5 start-8"><div class="panel fx-panel fx-panel--hero">${pipelineCard()}</div></div>
+  </div>
+</section>
+<section class="section" id="what" aria-labelledby="what-h">
+  <div class="wrap grid grid--top">
+    <div class="span-5"><h2 id="what-h">What is a forward deployed AI engineer?</h2></div>
+    <div class="span-6 start-7 stack-4 prose"><p>${esc(fde.what)}</p><p>I'm Sarmed Rizvi, an AI consultant for small and service businesses, and this is how I work: inside the business, on the real systems, until the AI is running. My team at Impleko has built 50+ voice agents and chatbots this way across 7 industries.</p></div>
+  </div>
+</section>
+<section class="section" id="does" aria-labelledby="does-h">
+  <div class="wrap">
+    <div class="section-head"><h2 id="does-h">What a forward deployed AI engineer does in your business</h2></div>
+    <div class="grid">
+      ${fde.does.map(([h, p]) => `<div class="span-4 what-item"><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('\n      ')}
+    </div>
+  </div>
+</section>
+<section class="section" id="compare" aria-labelledby="compare-h">
+  <div class="wrap">
+    <div class="section-head"><h2 id="compare-h">Forward deployed engineer vs AI consultant vs agency</h2><p>Who does what, from the first conversation to the system running a year later.</p></div>
+    <div class="table-wrap"><table>
+      <thead><tr>${c.cols.map(h => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead>
+      <tbody>${c.rows.map(([k, ...v]) => `<tr><th scope="row">${esc(k)}</th>${v.map(x => `<td>${esc(x)}</td>`).join('')}</tr>`).join('')}</tbody>
+    </table></div>
+  </div>
+</section>
+<section class="section" id="when" aria-labelledby="when-h">
+  <div class="wrap">
+    <div class="section-head"><h2 id="when-h">When a business needs a forward deployed AI engineer</h2></div>
+    <div class="wl-why wl-why--2">
+      ${fde.when.map(([h, p], i) => `<div class="wl-why__card"><span class="wl-why__n mono">0${i + 1}</span><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('\n      ')}
+    </div>
+  </div>
+</section>
+<section class="section" id="how" aria-labelledby="how-h">
+  <div class="wrap grid grid--top">
+    <div class="span-5 stack-4"><h2 id="how-h">How an engagement runs</h2><div class="btn-row"><a class="btn btn--primary" ${book}>Start with a call${arrow}</a></div></div>
+    <ol class="how-rows span-6 start-7">
+      ${fde.steps.map(([h, p]) => `<li><h3>${esc(h)}</h3><p>${esc(p)}</p></li>`).join('\n      ')}
+    </ol>
+  </div>
+</section>
+${faqBlock(fde.faqs, 'Questions about forward deployed AI engineers')}`;
+  return page({
+    path,
+    title: fde.metaTitle,
+    description: fde.metaDescription,
+    body,
+    graph: [
+      breadcrumbs(trail),
+      {
+        '@type': 'Service', '@id': `${site.url}${path}#service`, name: 'Forward deployed AI engineering', serviceType: 'Forward deployed AI engineering',
+        description: fde.metaDescription, provider: { '@id': `${site.url}/#person` }, brand: { '@id': `${site.url}/#org` }, areaServed: 'United States',
+        audience: { '@type': 'BusinessAudience', audienceType: 'Small and service businesses' }, url: `${site.url}${path}`,
+      },
+      faqLd(fde.faqs),
     ],
   });
 }

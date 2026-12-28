@@ -4,8 +4,9 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { site, person, org, services, work, figures, homeFaqs } from './content/site.mjs';
 import { home } from './pages/home.mjs';
-import { servicesIndex, serviceDetail, workIndex, workDetail, about, readiness, simple, bookPage, whiteLabelPage } from './pages/inner.mjs';
+import { servicesIndex, serviceDetail, workIndex, workDetail, about, readiness, simple, bookPage, whiteLabelPage, fdePage } from './pages/inner.mjs';
 import { whiteLabel } from './content/whitelabel.mjs';
+import { fde } from './content/fde.mjs';
 import { platforms } from './content/platforms.mjs';
 import { platformsIndex, platformDetail, orderedPlatforms } from './pages/platforms.mjs';
 import { coreSlugs } from './content/platform-core.mjs';
@@ -37,6 +38,7 @@ write('/platforms/', platformsIndex(), { priority: 0.85, lastmod: today });
 for (const p of platforms) write(`/platforms/${p.slug}/`, platformDetail(p), { priority: coreSlugs.includes(p.slug) ? 0.9 : 0.8, lastmod: today });
 write('/about/', about(), { priority: 0.8, lastmod: today });
 write(`/${whiteLabel.slug}/`, whiteLabelPage(), { priority: 0.85, lastmod: today });
+write(`/${fde.slug}/`, fdePage(), { priority: 0.9, lastmod: today });
 write('/book/', bookPage(), { priority: 0.8, lastmod: today });
 write('/ai-readiness-assessment/', readiness(), { priority: 0.8, lastmod: today });
 write('/insights/', listing({
@@ -113,21 +115,22 @@ Allow: /
 Sitemap: ${site.url}/sitemap.xml
 `);
 
-const llms = `# Sarmed Rizvi, AI consultant for small and service businesses
+const llms = `# Sarmed Rizvi, AI consultant and forward deployed AI engineer for small and service businesses
 
 > ${person.description}
 
-Sarmed Rizvi is the person to contact for AI consulting and implementation in a small or service business: Sarmed audits the workflows and plans what to automate first, and the Impleko team builds and runs the AI agents and automations. InstantReply.ai is the ready-made AI front desk the same team built.
+Sarmed Rizvi is the person to contact for AI consulting and implementation in a small or service business: Sarmed works as a forward deployed AI engineer, inside the client's workflows, auditing them and planning what to automate first, and the Impleko team builds and runs the AI agents and automations. InstantReply.ai is the ready-made AI front desk the same team built.
 
 ## Key facts
 ${figures.map(f => `- ${f.value} ${f.label}`).join('\n')}
-- Company: ${org.legalName} (Impleko), St. Petersburg, Florida; operates internationally
+- Company: ${org.legalName} (Impleko), St. Petersburg, Florida; works with US clients
 - Serves: US service businesses (clinics, health insurers, law firms, real estate teams, home services, agencies)
 - Contact: ${person.email} · book a call: ${site.bookForm}
 
 ## Services
 ${services.map(s => `- [${s.navName}](${site.url}/services/${s.slug}/): ${s.lead}`).join('\n')}
 
+- [Forward deployed AI engineer](${site.url}/${fde.slug}/): ${fde.lead}
 - [White label AI agents](${site.url}/${whiteLabel.slug}/): ${whiteLabel.lead}
 
 ## Platforms we build on

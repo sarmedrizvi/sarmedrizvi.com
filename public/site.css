@@ -1355,3 +1355,7 @@ a.hx-me { text-decoration: none; color: inherit; cursor: pointer; perspective: 9
 .pf-core__body > p { margin: 0; }
 .pf-core__pts { margin: 4px 0 8px; }
 .pf-corebadge { margin-top: 4px; }
+
+/* forward deployed page: 4 cards in a 2x2 grid */
+.wl-why--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 1023px) { .wl-why--2 { grid-template-columns: 1fr; } }
