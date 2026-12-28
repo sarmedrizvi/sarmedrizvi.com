@@ -35,6 +35,22 @@ export function home() {
   </div>
 </section>
 
+<section class="section ground-inverse intro-v" id="intro" aria-labelledby="intro-h">
+  <div class="wrap grid grid--middle">
+    <div class="span-4 stack-4 intro-v__text">
+      <p class="mono intro-v__k">Intro · 1:35</p>
+      <h2 id="intro-h">Meet Sarmed in 90 seconds</h2>
+      <p class="t-lead">Who I am, how I work as a forward deployed AI engineer, and what my team at Impleko builds for clients.</p>
+    </div>
+    <div class="span-8 intro-v__media">
+      <button class="yt" type="button" data-yt="WTEdPXKiZKs" aria-label="Play video: Sarmed, forward deployed AI engineer (1 minute 35 seconds)">
+        <img src="/img/intro-video.jpg" alt="Sarmed Rizvi, AI consultant, co-founder of Impleko and forward deployed AI engineer, speaking on camera" width="1280" height="720" loading="lazy">
+        <span class="yt__play" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+      </button>
+    </div>
+  </div>
+</section>
+
 <section class="mq" aria-label="Clients">
   <p class="mq__label mono">Agents and automations running for</p>
   <div class="mq__track" data-marquee>
@@ -224,6 +240,7 @@ export function home() {
     body,
     graph: [
       { '@type': 'WebPage', '@id': `${site.url}/#webpage`, url: `${site.url}/`, name: 'AI implementation consultant for service businesses', about: { '@id': `${site.url}/#person` }, isPartOf: { '@id': `${site.url}/#website` }, primaryImageOfPage: `${site.url}/img/share.jpg` },
+      { '@type': 'VideoObject', '@id': `${site.url}/#intro-video`, name: 'Sarmed - Forward deployed AI engineer', description: 'Sarmed Rizvi, AI consultant and forward deployed AI engineer, co-founder of Impleko, gives a short introduction: who Sarmed is and how the Impleko team builds AI agents and automations for businesses.', thumbnailUrl: `${site.url}/img/intro-video.jpg`, uploadDate: '2026-12-28T14:55:47-08:00', duration: 'PT1M35S', contentUrl: 'https://www.youtube.com/watch?v=WTEdPXKiZKs', embedUrl: 'https://www.youtube-nocookie.com/embed/WTEdPXKiZKs', author: { '@id': `${site.url}/#person` } },
       { '@type': 'FAQPage', mainEntity: homeFaqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
     ],
   });

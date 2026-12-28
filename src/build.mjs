@@ -61,7 +61,7 @@ for (const a of legacy) write(a.path, article(a), { priority: 0.5, lastmod: a.da
 write('/privacy/', simple({
   path: '/privacy/', title: 'Privacy | Sarmed Rizvi', h1: 'Privacy',
   description: 'How this website handles your information.',
-  html: `<p>This website does not use advertising cookies or sell personal data. The fonts load from Google Fonts. Booking links open Calendly, which has its own privacy policy.</p>
+  html: `<p>This website does not use advertising cookies or sell personal data. The fonts load from Google Fonts. The intro video on the home page loads from YouTube (privacy-enhanced mode) only when you press play. Booking links open Calendly, which has its own privacy policy.</p>
 <p>The AI readiness scorecard runs in your browser and does not send your answers anywhere.</p>
 <p>If you email us, we use your message only to reply. To ask about or delete anything we hold, email <a class="link" href="mailto:${person.email}">${person.email}</a>.</p>
 <p>${org.legalName}, St. Petersburg, Florida.</p>`,

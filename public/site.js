@@ -451,3 +451,14 @@ initMagnet();
   const ro = new ResizeObserver(es => es.forEach(e => set(e.target)));
   fits.forEach(el => { set(el); ro.observe(el); });
 })();
+
+// Click-to-load YouTube: no YouTube scripts or cookies until the visitor presses play.
+document.querySelectorAll('[data-yt]').forEach(btn => btn.addEventListener('click', () => {
+  if (btn.classList.contains('is-on')) return;
+  const f = document.createElement('iframe');
+  f.src = `https://www.youtube-nocookie.com/embed/${btn.dataset.yt}?autoplay=1&rel=0&modestbranding=1`;
+  f.title = btn.getAttribute('aria-label').replace(/^Play video: /, '');
+  f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+  f.allowFullscreen = true;
+  btn.classList.add('is-on'); btn.replaceChildren(f);
+}));
