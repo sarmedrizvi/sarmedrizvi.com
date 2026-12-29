@@ -8,7 +8,7 @@ keyword: ai receptionist cost
 
 **Short answer:** an AI receptionist usually costs a small business about $29 to $350 a month on a ready-made plan, and more if you get a lot of calls. At 300 three-minute calls a month, the five AI services I compared come to between $129 and $500. A custom one can cost about $0.12 a minute to run, but you also pay someone to build it.
 
-I'm Sarmed Rizvi, an AI consultant for small and service businesses and co-founder of Impleko. We build custom phone agents and also sell a ready-made one, InstantReply.ai, so I have a stake in this. InstantReply is in the comparison at its white-label partner price, the rate agencies pay for each client, and it isn't the cheapest. The prices below come from each company's own pricing page, checked on 27 December 2026, before tax.
+I'm Sarmed Rizvi, an AI consultant for small and service businesses and co-founder of Impleko. We build custom phone agents and also sell a ready-made one, InstantReply.ai, so I have a stake in this. InstantReply is in the comparison at the price a business pays us directly, and it isn't the cheapest. The other prices come from each company's own pricing page, checked on 27 December 2026. Ours are current as of 29 December. All are before tax.
 
 ## How much does an AI receptionist cost per month?
 
@@ -19,11 +19,11 @@ The advertised price only covers a set number of minutes, calls or callers. This
 | [Goodcall](https://www.goodcall.com/pricing) | Per different caller | $79 | $129 | $129 |
 | [Rosie](https://heyrosie.com/pricing) | Bundle of minutes | $149 | $149 | $299 |
 | [Dialzara](https://dialzara.com/pricing) | Bundle of minutes | $135 | $349 | $524 |
-| [InstantReply.ai (ours), partner price](https://instantreply.ai/white-label-ai-agent-pricing) | Bundle of minutes | $91.50 | $241.50 | $391.50 |
+| [InstantReply.ai (ours), done for you](https://instantreply.ai) | Bundle of minutes | $108.50 | $222.50 | $336.50 |
 | [Smith.ai, AI plans](https://smith.ai/pricing/ai-receptionist) | Per call | $212.50 | $500 | $800 |
 | [Smith.ai, human receptionists](https://smith.ai/pricing/receptionists) | Per call | $915 | $2,100 | $3,800 |
 
-I used the cheapest monthly plan for each volume and added any extra usage. Rosie doesn't charge by the minute when you go over. It moves you up to the next plan, and you stay there until you switch back. The InstantReply figures leave out its $150 onboarding fee and optional monitoring.
+I used the cheapest monthly plan for each volume and added any extra usage. Rosie doesn't charge by the minute when you go over. It moves you up to the next plan, and you stay there until you switch back. The InstantReply figures include the build and maintenance but leave out its one-time $150 onboarding fee.
 
 Price isn't the only difference. Smith.ai's AI can pass a difficult call to one of its live receptionists, and Goodcall's Starter plan allows only one team member and one connected tool.
 
@@ -39,17 +39,19 @@ Before comparing plans, look at last month's phone bill. You need the number of 
 
 ## How much does InstantReply.ai cost?
 
-InstantReply's [white-label pricing](https://instantreply.ai/white-label-ai-agent-pricing) is for agencies that sell it to their clients under their own brand. They pay for each client they put live, with no build fee:
+InstantReply is done for you. We build the agent, connect it to your CRM and calendar, set up the phone number and maintain it after launch, so you don't have to set anything up yourself. Setup takes five days. These are the prices for a business buying direct:
 
-| Partner plan | Monthly price per client | Included | Extra use |
+| Plan | Monthly price | Included | Extra use |
 |---|---|---|---|
-| AI Voice | $79 | 250 minutes | $0.25 a minute |
-| AI SMS | $49 | 1,000 texts | $0.04 a text |
-| AI SMS + Voice | $119 | 1,000 texts and 250 minutes | Same rates |
+| AI Voice | $99 | 250 minutes | $0.19 a minute |
+| AI SMS | $99 | 1,000 text replies | $0.061 a reply on smaller bundles |
+| AI SMS + AI Voice | $198 | 1,000 text replies and 250 minutes | Same rates |
 
-Onboarding is $150 once per client. Weekly call reviews, prompt fixes and uptime monitoring are optional, at $57 a month for voice or SMS and $97 for both. A client's number may also need carrier registration for texting, at $87 once and $10 a month.
+Onboarding is $150 once, even if you take both. Incoming texts are free, and script changes after launch are part of the monthly price.
 
-A client with 300 three-minute calls costs the agency $241.50 a month, or $298.50 with monitoring. The agency sets its own price, so a business buying through one should expect to pay more than this. If you want InstantReply for your own business, [direct plans are priced separately](https://instantreply.ai/never-miss-a-lead-pricing).
+With 300 three-minute calls, you'd use 900 minutes. That's $99 plus 650 extra minutes at $0.19, or $222.50 a month. Each call is rounded up to the next full minute, so a call of 61 seconds counts as two. GoHighLevel is the standard connection, and any other CRM needs to be agreed before you start. You can cancel with 30 days' notice.
+
+Agencies that sell InstantReply under their own brand have separate partner prices.
 
 ## What about GoHighLevel's AI receptionist?
 

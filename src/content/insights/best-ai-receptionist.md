@@ -10,7 +10,7 @@ keyword: best ai receptionist
 
 I'm Sarmed Rizvi, an AI consultant and co-founder of Impleko. We build custom phone agents and sell our own receptionist, InstantReply.ai. It's first on this list and marked as ours, so weigh that placing accordingly. Doing the setup yourself with one of the others usually costs less, and I say where.
 
-I compared published prices, features and help pages on 28 December 2026. This wasn't a call-quality test, so use the free trials and the test calls below to judge how each one sounds.
+I compared published prices, features and help pages on 28 December 2026, and updated the InstantReply.ai price on 29 December. This wasn't a call-quality test, so use the free trials and the test calls below to judge how each one sounds.
 
 ## Start with why you miss calls
 
@@ -34,7 +34,7 @@ These are monthly prices for three-minute calls, each from a different person, b
 
 | Service | 100 calls | 300 calls | 500 calls | Books into your calendar? |
 |---|---|---|---|---|
-| [InstantReply.ai (ours), partner price](https://instantreply.ai/white-label-ai-agent-pricing) | $91.50 | $241.50 | $391.50 | Yes |
+| [InstantReply.ai (ours), done for you](https://instantreply.ai) | $108.50 | $222.50 | $336.50 | Yes |
 | [Upfirst](https://upfirst.ai/pricing) | $69.95 | $159.95 | $299 | Yes, every plan |
 | [Goodcall](https://www.goodcall.com/pricing) | $79 | $129 | $129 | Yes, Google Calendar built in |
 | [Quo with Sona, one user](https://www.quo.com/pricing) | $68 | $145.50 | $218 | Texts a booking link |
@@ -42,7 +42,7 @@ These are monthly prices for three-minute calls, each from a different person, b
 | [Rosie](https://heyrosie.com/pricing) | $149 | $149 | $299 | Yes, from the $149 plan |
 | [Smith.ai AI Receptionist](https://smith.ai/pricing/ai-receptionist) | $212.50 | $500 | $800 | Yes, every plan |
 
-The InstantReply figures are what an agency pays us for each client, before a $150 onboarding fee. Buying direct costs more. HighLevel isn't in the table because its phone charges and your HighLevel plan are billed separately.
+The InstantReply figures are for a business buying direct. They include the build, the connections and maintenance, but leave out a one-time $150 onboarding fee. HighLevel isn't in the table because its phone charges and your HighLevel plan are billed separately.
 
 My [AI receptionist cost guide](/insights/ai-receptionist-cost/) explains how the billing works and when a custom build pays off.
 
@@ -50,11 +50,13 @@ My [AI receptionist cost guide](/insights/ai-receptionist-cost/) explains how th
 
 ### 1. InstantReply.ai: best if you want it built for you
 
-We build the agent, connect it to your calendar and CRM, set up the phone number and maintain it after launch. On our direct plans, setup takes five days. Changes to the script or the questions it asks are covered by the monthly price.
+You don't have to set anything up yourself. We build the agent, connect it to your calendar and CRM, set up the phone number and maintain it after launch. Setup takes five days, and changes to the script or the questions it asks are covered by the monthly price.
 
-It answers calls, asks your qualifying questions, and books, moves or cancels appointments. It can also call new leads when they fill in a form. Agencies can sell it to their own clients under their own brand.
+AI Voice costs $99 a month with 250 minutes, then $0.19 a minute, plus $150 once for onboarding. Each call is rounded up to the next full minute. Adding AI SMS, which answers texts, brings it to $198 a month with 1,000 text replies included.
 
-**Watch out for:** if you're happy setting up an agent yourself, Upfirst or Goodcall will cost less. GoHighLevel is our standard connection, and other CRMs need to be agreed before you start. Business owners should use the [direct plans](https://instantreply.ai/never-miss-a-lead-pricing), which need 30 days' notice to cancel.
+It answers calls, asks your qualifying questions, and books, moves or cancels appointments. It can also call new leads when they fill in a form. Agencies can sell it to their own clients under their own brand, at separate partner prices.
+
+**Watch out for:** if you're happy setting up an agent yourself, Upfirst or Goodcall will cost less. GoHighLevel is our standard connection, and other CRMs need to be agreed before you start. You need to give 30 days' notice to cancel.
 
 ### 2. Upfirst: best for setting up yourself
 
