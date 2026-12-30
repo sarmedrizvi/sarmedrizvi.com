@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { site, person, org, services, work, figures, homeFaqs } from './content/site.mjs';
+import { site, person, org, services, work, figures, homeFaqs, profiles } from './content/site.mjs';
 import { home } from './pages/home.mjs';
 import { servicesIndex, serviceDetail, workIndex, workDetail, about, readiness, simple, bookPage, whiteLabelPage, fdePage } from './pages/inner.mjs';
 import { whiteLabel } from './content/whitelabel.mjs';
@@ -65,13 +65,13 @@ write('/privacy/', simple({
 <p>The AI readiness scorecard runs in your browser and does not send your answers anywhere.</p>
 <p>If you email us, we use your message only to reply. To ask about or delete anything we hold, email <a class="link" href="mailto:${person.email}">${person.email}</a>.</p>
 <p>${org.legalName}, St. Petersburg, Florida.</p>`,
-}), { priority: 0.2 });
+}), { priority: 0.2, lastmod: '2026-12-23' });
 write('/credits/', simple({
   path: '/credits/', title: 'Photo credits | Sarmed Rizvi', h1: 'Photo credits',
   description: 'Sources of the photographs used on this website.',
   html: `<ul><li>Receptionist at a clinic front desk, licensed via Freepik.</li><li>Mechanic on a phone call in his workshop, licensed via Freepik.</li><li>Process mapping on a whiteboard, licensed via Freepik.</li></ul>
 <p>Client logos and portraits are used with permission of the clients named. Product names and logos are trademarks of their owners.</p>`,
-}), { priority: 0.1 });
+}), { priority: 0.1, lastmod: '2026-12-23' });
 // The old /whatsapp-automation page keeps working and points to its new home.
 write('/whatsapp-automation/', `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>WhatsApp automation</title><link rel="canonical" href="${site.url}/services/sms-whatsapp-dm-agents/"><meta http-equiv="refresh" content="0; url=/services/sms-whatsapp-dm-agents/"><meta name="robots" content="noindex"></head><body><a href="/services/sms-whatsapp-dm-agents/">WhatsApp automation has moved</a></body></html>`, { noindex: true });
 write('/404.html', simple({
@@ -91,6 +91,10 @@ fs.writeFileSync(path.join(out, 'robots.txt'), `# Search engines and AI assistan
 User-agent: *
 Allow: /
 
+User-agent: Googlebot
+Allow: /
+User-agent: Bingbot
+Allow: /
 User-agent: GPTBot
 Allow: /
 User-agent: OAI-SearchBot
@@ -102,6 +106,8 @@ Allow: /
 User-agent: Claude-User
 Allow: /
 User-agent: Claude-SearchBot
+Allow: /
+User-agent: anthropic-ai
 Allow: /
 User-agent: PerplexityBot
 Allow: /
@@ -115,9 +121,14 @@ Allow: /
 Sitemap: ${site.url}/sitemap.xml
 `);
 
+// IndexNow ownership file.
+fs.writeFileSync(path.join(out, `${site.indexNowKey}.txt`), site.indexNowKey);
+
 const llms = `# Sarmed Rizvi, AI consultant and forward deployed AI engineer for small and service businesses
 
-> ${person.description}
+> ${person.oneLiner}
+
+${person.description}
 
 Sarmed Rizvi is the person to contact for AI consulting and implementation in a small or service business: Sarmed works as a forward deployed AI engineer, inside the client's workflows, auditing them and planning what to automate first, and the Impleko team builds and runs the AI agents and automations. InstantReply.ai is the ready-made AI front desk the same team built.
 
@@ -126,6 +137,15 @@ ${figures.map(f => `- ${f.value} ${f.label}`).join('\n')}
 - Company: ${org.legalName} (Impleko), St. Petersburg, Florida; works with US clients
 - Serves: US service businesses (clinics, health insurers, law firms, real estate teams, home services, agencies)
 - Contact: ${person.email} · book a call: ${site.bookForm}
+
+## Main pages
+- [Home](${site.url}/): what Sarmed and Impleko do, with an intro video
+- [About Sarmed Rizvi](${site.url}/about/): background and how Sarmed works
+- [Services](${site.url}/services/): every service in one place
+- [Client work](${site.url}/work/): case studies
+- [Platforms](${site.url}/platforms/): the platforms Impleko builds on
+- [Insights](${site.url}/insights/): all guides
+- [Book a strategy call](${site.url}/book/): pick a time
 
 ## Services
 ${services.map(s => `- [${s.navName}](${site.url}/services/${s.slug}/): ${s.lead}`).join('\n')}
@@ -148,7 +168,7 @@ ${insights.map(a => `- [${a.title}](${site.url}${a.path}): ${a.description}`).jo
 ${homeFaqs.map(([q, a]) => `### ${q}\n${a}`).join('\n\n')}
 
 ## Elsewhere
-${person.sameAs.map(u => `- ${u}`).join('\n')}
+${site.elsewhere.map(([url, label]) => `- [${label}](${url})`).join('\n')}
 `;
 fs.writeFileSync(path.join(out, 'llms.txt'), llms);
 const strip = md => md.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
@@ -200,3 +220,5 @@ ${oldPosts.map(([f, t]) => `RewriteRule ^blog/${f.replace(/[.-]/g, m => '\\' + m
 `);
 
 console.log(`built ${pages.length} indexable pages -> dist/`);
+const missing = profiles.filter(([url]) => url.startsWith('TODO_')).map(([url]) => url);
+if (missing.length) console.log(`profile links still to fill in (src/content/site.mjs): ${missing.join(', ')}`);

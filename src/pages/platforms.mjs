@@ -200,10 +200,11 @@ ${cases.length ? `<section class="section" id="work" aria-labelledby="work-h">
     body,
     graph: [
       breadcrumbs(trail),
+      { '@type': 'WebPage', '@id': `${url}#page`, url, name: p.metaTitle, mainEntity: { '@id': `${url}#service` },
+        about: { '@type': 'SoftwareApplication', name: p.name, applicationCategory: 'BusinessApplication', ...(p.vendor ? { publisher: { '@type': 'Organization', name: p.vendor } } : {}) } },
       {
         '@type': 'Service', '@id': `${url}#service`, name: p.h1, serviceType: p.keyword,
         description: p.metaDescription, provider: { '@id': `${site.url}/#org` }, areaServed: { '@type': 'Country', name: 'United States' }, url,
-        about: { '@type': 'SoftwareApplication', name: p.name, applicationCategory: 'BusinessApplication', ...(p.vendor ? { publisher: { '@type': 'Organization', name: p.vendor } } : {}) },
         ...(cases.length ? { subjectOf: cases.map(w => ({ '@type': 'CreativeWork', name: `${w.client}: ${w.title}`, url: `${site.url}/work/${w.slug}/` })) } : {}),
       },
       faqLd(faqAll),

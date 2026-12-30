@@ -4,9 +4,25 @@
 // canonical block (team of 15, Impleko LLC address), and Sarmed's brief (about four years of AI automation).
 // CONFIRM markers: facts to check with Sarmed before launch.
 
+/**
+ * Public profiles: feeds the Person sameAs, the footer and llms.txt.
+ * A TODO_ value is left out of the built site (the build prints a reminder) until it is replaced with a full URL.
+ */
+export const profiles = [
+  ['https://www.linkedin.com/in/sarmedrizvi', 'LinkedIn'],
+  ['TODO_UPWORK', 'Upwork'],
+  ['https://github.com/sarmedrizvi', 'GitHub'],
+  ['TODO_X', 'X'],
+  ['TODO_INSTAGRAM', 'Instagram'],
+  ['https://contra.com/sarmedai', 'Contra'],
+];
+export const liveProfiles = profiles.filter(([url]) => !url.startsWith('TODO_'));
+
 export const site = {
   url: (process.env.SITE_URL || 'https://sarmedrizvi.com').replace(/\/$/, ''),
   name: 'Sarmed Rizvi, AI implementation consultant',
+  // Public by design: IndexNow proves ownership by reading /<key>.txt on the site.
+  indexNowKey: '1f846b86e9787cff9c481fe09a20fa83',
   primaryAction: 'Book a strategy call',
   // Every booking button goes to /book/, which embeds the InstantReply booking form.
   bookUrl: '/book/',
@@ -18,21 +34,21 @@ export const site = {
   elsewhere: [
     ['https://impleko.ai', 'Impleko.ai'],
     ['https://instantreply.ai', 'InstantReply.ai'],
-    ['https://www.linkedin.com/in/sarmedrizvi', 'LinkedIn'],
-    ['https://github.com/sarmedrizvi', 'GitHub'],
+    ...liveProfiles,
   ],
 };
 
 export const person = {
   name: 'Sarmed Rizvi',
-  jobTitle: 'AI consultant, forward deployed AI engineer and co-founder of Impleko',
+  jobTitle: 'AI Consultant',
+  // Used word for word on every platform (see plans/ai-search-90-day-plan.md).
+  oneLiner: 'Sarmed Rizvi is an AI consultant and forward deployed AI engineer for small and service businesses, and co-founder of Impleko. 50+ voice agents and chatbots built across 7 industries, mostly on GoHighLevel and Claude.',
   description:
     'Sarmed Rizvi is an AI consultant for small and service businesses who works as a forward deployed AI engineer: an AI implementation and automation consultant and the co-founder of Impleko, an AI automation agency, and InstantReply.ai. Sarmed works inside a business, maps how it operates, removes the repeated work and automates as much of it as possible, across operations, sales, customer service, admin and reporting, with AI agents, workflow automation and custom AI tools.',
   email: 'sarmed@impleko.com',
   image: '/img/sarmed-rizvi.jpg',
   sameAs: [
-    'https://www.linkedin.com/in/sarmedrizvi',
-    'https://github.com/sarmedrizvi',
+    ...liveProfiles.map(([url]) => url),
     'https://impleko.ai',
     'https://instantreply.ai',
   ],

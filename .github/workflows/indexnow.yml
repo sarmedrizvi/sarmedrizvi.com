@@ -1,0 +1,36 @@
+# After a push to main: find the pages whose content changed, wait for Amplify to publish them, submit them to IndexNow.
+name: IndexNow
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: # run by hand to resubmit every URL in the sitemap
+permissions:
+  contents: read
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Submit every URL
+        if: github.event_name == 'workflow_dispatch'
+        run: node scripts/indexnow.mjs --all
+      - name: Submit changed URLs
+        if: github.event_name == 'push'
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          git cat-file -e "$BEFORE^{commit}" 2>/dev/null || BEFORE=$(git rev-parse HEAD^)
+          git worktree add --detach "$RUNNER_TEMP/before" "$BEFORE"
+          ln -s "$PWD/node_modules" "$RUNNER_TEMP/before/node_modules"
+          (cd "$RUNNER_TEMP/before" && node src/build.mjs) &
+          npm run build
+          wait $!
+          node scripts/indexnow.mjs --changed "$RUNNER_TEMP/before/dist" dist
