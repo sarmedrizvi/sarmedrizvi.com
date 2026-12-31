@@ -6,6 +6,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { site } from '../src/content/site.mjs';
+import { pageContent as content } from '../src/lib.mjs';
 
 const ENDPOINT = 'https://api.indexnow.org/indexnow';
 const WAIT_MS = 15 * 60_000, POLL_MS = 15_000;
@@ -17,8 +18,6 @@ const args = argv.filter(a => a !== '--dry-run');
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 const locs = xml => [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
-/** What a reader sees: title, description and main content. Shared nav, footer and schema edits don't count as a page change. */
-const content = html => [/<title>[\s\S]*?<\/title>/, /<meta name="description"[^>]*>/, /<main[\s\S]*<\/main>/].map(re => html.match(re)?.[0] ?? '').join('\n');
 
 async function get(url) {
   const res = await fetch(url, { cache: 'no-store', signal: AbortSignal.timeout(20_000) });

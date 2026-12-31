@@ -1,0 +1,254 @@
+{
+ "/": {
+  "hash": "1f7f67bd39c83579",
+  "date": "2026-12-31"
+ },
+ "/services/": {
+  "hash": "f6570789d664c4ee",
+  "date": "2026-12-23"
+ },
+ "/services/ai-implementation-consulting/": {
+  "hash": "7c5a2bbdf9758c33",
+  "date": "2026-12-28"
+ },
+ "/services/custom-ai-agents-chatbots/": {
+  "hash": "cbf5621979c78903",
+  "date": "2026-12-23"
+ },
+ "/services/crm-workflow-automation/": {
+  "hash": "6452a9bab82774b5",
+  "date": "2026-12-23"
+ },
+ "/services/ai-internal-tools/": {
+  "hash": "ac42bf3cad107995",
+  "date": "2026-12-23"
+ },
+ "/services/ai-voice-agents/": {
+  "hash": "ee1ac27de035f4bf",
+  "date": "2026-12-23"
+ },
+ "/services/sms-whatsapp-dm-agents/": {
+  "hash": "4951acf27acc3e1b",
+  "date": "2026-12-23"
+ },
+ "/services/ai-lead-generation/": {
+  "hash": "3e07986dd49178da",
+  "date": "2026-12-23"
+ },
+ "/services/ai-content-automation/": {
+  "hash": "916a1bf51841fc0c",
+  "date": "2026-12-23"
+ },
+ "/work/": {
+  "hash": "80f65f2b5235dc26",
+  "date": "2026-12-23"
+ },
+ "/work/health-plans-of-north-carolina/": {
+  "hash": "62f4faef8dc4ca94",
+  "date": "2026-12-23"
+ },
+ "/work/chase-real-estate/": {
+  "hash": "90b563b30d995edd",
+  "date": "2026-12-23"
+ },
+ "/work/santos-group/": {
+  "hash": "989bc8094643aabf",
+  "date": "2026-12-23"
+ },
+ "/work/knight-law-group/": {
+  "hash": "6b19edff1c54e1f7",
+  "date": "2026-12-23"
+ },
+ "/work/zeplan-mydriverparis/": {
+  "hash": "4cbb7f5eeebedace",
+  "date": "2026-12-23"
+ },
+ "/work/newmedix/": {
+  "hash": "87f575e2c580fcdd",
+  "date": "2026-12-23"
+ },
+ "/work/reprime-group/": {
+  "hash": "ec0c17fcc6516682",
+  "date": "2026-12-23"
+ },
+ "/work/dr-kevins-wellness/": {
+  "hash": "77ade0dd58b58046",
+  "date": "2026-12-23"
+ },
+ "/work/impleko-bid-tracker/": {
+  "hash": "bd985068c394dd4c",
+  "date": "2026-12-23"
+ },
+ "/platforms/": {
+  "hash": "d94d207ecac35222",
+  "date": "2026-12-23"
+ },
+ "/platforms/claude/": {
+  "hash": "b12ef6c3ece62351",
+  "date": "2026-12-23"
+ },
+ "/platforms/gohighlevel/": {
+  "hash": "6c6c9ff499da9f9c",
+  "date": "2026-12-23"
+ },
+ "/platforms/n8n/": {
+  "hash": "5e49cf4bf2810c50",
+  "date": "2026-12-23"
+ },
+ "/platforms/retell-ai/": {
+  "hash": "14f957e1835dd6ed",
+  "date": "2026-12-23"
+ },
+ "/platforms/vapi/": {
+  "hash": "66cd97e781bf86a2",
+  "date": "2026-12-23"
+ },
+ "/platforms/openai/": {
+  "hash": "750e5baffeae9c76",
+  "date": "2026-12-23"
+ },
+ "/platforms/salesforce/": {
+  "hash": "1ddf1ffc24209492",
+  "date": "2026-12-23"
+ },
+ "/platforms/airtable/": {
+  "hash": "7fff1ed32f5fa5b0",
+  "date": "2026-12-23"
+ },
+ "/platforms/zapier/": {
+  "hash": "b2b008143f0cef77",
+  "date": "2026-12-23"
+ },
+ "/platforms/twilio/": {
+  "hash": "ab92c85268d11f88",
+  "date": "2026-12-23"
+ },
+ "/about/": {
+  "hash": "35117f12b6563a3d",
+  "date": "2026-12-31"
+ },
+ "/white-label-ai-agents/": {
+  "hash": "aadfc5f30a435f3f",
+  "date": "2026-12-23"
+ },
+ "/book/": {
+  "hash": "2bfc7317bb6e39c9",
+  "date": "2026-12-31"
+ },
+ "/ai-readiness-assessment/": {
+  "hash": "4d6dbaae8f2a4ed2",
+  "date": "2026-12-23"
+ },
+ "/insights/": {
+  "hash": "ff60cc54612be4ad",
+  "date": "2026-12-30"
+ },
+ "/insights/n8n-vs-zapier/": {
+  "hash": "f81c4db593c94f44",
+  "date": "2026-12-23"
+ },
+ "/insights/how-to-hire-an-ai-consultant-for-small-business/": {
+  "hash": "20c8fc322710c6f4",
+  "date": "2026-12-25"
+ },
+ "/insights/gohighlevel-ai-agents-guide/": {
+  "hash": "a0b1eb410adeea60",
+  "date": "2026-12-23"
+ },
+ "/insights/best-ai-voice-agent-platforms/": {
+  "hash": "b870fd2f4859e32f",
+  "date": "2026-12-23"
+ },
+ "/insights/what-does-an-ai-implementation-consultant-do/": {
+  "hash": "4f246bf04bbb1c88",
+  "date": "2026-12-22"
+ },
+ "/insights/how-to-implement-ai-in-your-business/": {
+  "hash": "cb71e329bbd6fcbc",
+  "date": "2026-12-22"
+ },
+ "/insights/ai-automation-examples-for-service-businesses/": {
+  "hash": "bf08a2e6ffc5f06b",
+  "date": "2026-12-22"
+ },
+ "/insights/ai-agents-vs-chatbots-vs-automations/": {
+  "hash": "3da5068a75c61ab8",
+  "date": "2026-12-22"
+ },
+ "/blog/": {
+  "hash": "d8b628b91c78da5c",
+  "date": "2026-12-23"
+ },
+ "/blog/revolutionizing-revenue-cycle-management-with-ai-and-automation-agents/": {
+  "hash": "02681458f50f7812",
+  "date": "2025-04-15"
+ },
+ "/blog/revolutionizing-healthcare-a-practical-guide-to-ai-agents-and-medical-automation/": {
+  "hash": "e5cb68a8cb581d5b",
+  "date": "2025-03-29"
+ },
+ "/blog/how-ai-chatbots-are-reshaping-patient-care-in-medical-industry/": {
+  "hash": "774e16382200089f",
+  "date": "2025-03-28"
+ },
+ "/blog/ragate-transforming-conversational-ai-with-adaptive-knowledge-retrieval/": {
+  "hash": "dcda94826be622c6",
+  "date": "2024-11-19"
+ },
+ "/blog/crafting-perfect-prompts-how-to-unlock-chatgpts-full-potential/": {
+  "hash": "6add339a97252060",
+  "date": "2024-11-10"
+ },
+ "/blog/revolutionizing-digital-experiences-the-future-of-ai-agents/": {
+  "hash": "c6d6d1b2aff5a4ac",
+  "date": "2024-10-27"
+ },
+ "/blog/how-transform-your-brainstorming-process-with-ai/": {
+  "hash": "42175b2a95269905",
+  "date": "2024-10-15"
+ },
+ "/blog/unlock-the-power-of-whatsapp-automation-elevate-your-business-communication/": {
+  "hash": "769b1211f2a1861f",
+  "date": "2024-10-09"
+ },
+ "/privacy/": {
+  "hash": "15f62637192815f8",
+  "date": "2026-12-31"
+ },
+ "/credits/": {
+  "hash": "6559d827b808fcf8",
+  "date": "2026-12-23"
+ },
+ "/insights/how-much-does-an-ai-consultant-cost/": {
+  "hash": "8f0682b22b8789ac",
+  "date": "2026-12-26"
+ },
+ "/insights/ai-receptionist-cost/": {
+  "hash": "6b8493a968c56a59",
+  "date": "2026-12-29"
+ },
+ "/insights/claude-for-small-business/": {
+  "hash": "ef96f51ceab86239",
+  "date": "2026-12-28"
+ },
+ "/insights/best-ai-receptionist/": {
+  "hash": "28bcd2aa32314222",
+  "date": "2026-12-29"
+ },
+ "/forward-deployed-ai-engineer/": {
+  "hash": "55e6f7e41b1cb86d",
+  "date": "2026-12-31"
+ },
+ "/insights/what-is-a-forward-deployed-engineer/": {
+  "hash": "9dab7be1af15a55c",
+  "date": "2026-12-26"
+ },
+ "/insights/new-ai-tools-this-week/": {
+  "hash": "e34367dd23a5f21b",
+  "date": "2026-12-29"
+ },
+ "/insights/how-to-build-an-ai-agent/": {
+  "hash": "d09dd0aee09e8561",
+  "date": "2026-12-30"
+ }
+}

@@ -22,3 +22,9 @@ npm run indexnow -- /insights/my-post/    # specific pages
 ```
 
 Add `--dry-run` to see the URLs without sending them.
+
+## Sitemap dates
+
+`lastmod` is the day a page's title, description or main content last changed. Each build compares its pages with the published
+`/lastmod.json` and keeps the old date where nothing changed. Nothing to update by hand; `src/content/lastmod-seed.json` is only
+the fallback for when the live file can't be read.

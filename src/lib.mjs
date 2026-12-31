@@ -14,3 +14,6 @@ export const ld = obj => `<script type="application/ld+json">${JSON.stringify(ob
 
 /** A slugged id from text. */
 export const slug = s => String(s).toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+
+/** What a reader sees: title, description and main content. Shared nav, footer and schema edits don't count as a page change. */
+export const pageContent = html => [/<title>[\s\S]*?<\/title>/, /<meta name="description"[^>]*>/, /<main[\s\S]*<\/main>/].map(re => html.match(re)?.[0] ?? '').join('\n');
