@@ -1,5 +1,5 @@
 // The shell every page shares: head (SEO, share tags, JSON-LD), nav, closing band and footer.
-import { esc, arrow, chev, ld } from './lib.mjs';
+import { contraBtn, esc, arrow, chev, ld } from './lib.mjs';
 import { site, person, org, services } from './content/site.mjs';
 
 const FONTS = 'https://fonts.googleapis.com/css2?family=Gabarito:wght@400..700&family=Figtree:wght@400..600&family=DM+Mono:wght@400;500&display=swap';
@@ -139,6 +139,7 @@ function footer({ close = true } = {}) {
           <a class="nav__logo" href="/">${esc(person.name)}</a>
           <p class="footer__lede">${esc(site.footerLede)}</p>
           <p class="t-small"><a class="link" href="mailto:${person.email}">Email ${esc(person.name.split(' ')[0])}</a></p>
+          ${contraBtn()}
         </div>
         ${col('Services', services.slice(0, 4).map(s => [`/services/${s.slug}/`, s.navName]))}
         ${col('Agents', [...services.slice(4).map(s => [`/services/${s.slug}/`, s.navName]), ['/white-label-ai-agents/', 'White label AI agents']])}

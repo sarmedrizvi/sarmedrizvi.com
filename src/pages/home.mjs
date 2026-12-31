@@ -1,4 +1,4 @@
-import { esc, arrow } from '../lib.mjs';
+import { esc, arrow, contraBtn } from '../lib.mjs';
 import { page, breadcrumbs } from '../layout.mjs';
 import { site, person, services, work, figures, agents, homeFaqs, tools } from '../content/site.mjs';
 import { coreCards } from './platforms.mjs';
@@ -41,6 +41,7 @@ export function home() {
       <p class="mono intro-v__k">Intro · 1:35</p>
       <h2 id="intro-h">Meet Sarmed in 90 seconds</h2>
       <p class="t-lead">Who I am, how I work as a forward deployed AI engineer, and what my team at Impleko builds for clients.</p>
+      <div class="btn-row intro-v__cta"><a class="btn btn--primary" ${book}>${site.primaryAction}${arrow}</a>${contraBtn()}</div>
     </div>
     <div class="span-8 intro-v__media">
       <button class="yt" type="button" data-yt="WTEdPXKiZKs" aria-label="Play video: Sarmed, forward deployed AI engineer (1 minute 35 seconds)">

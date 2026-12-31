@@ -43,7 +43,7 @@ export const fde = {
   ],
 
   steps: [
-    ['Discovery call', 'Thirty minutes on how your business runs and where the repeated work is. No charge.'],
+    ['Strategy call', 'Thirty minutes on how your business runs and where the repeated work is. The call is $50.'],
     ['Inside the workflow', 'I map the chosen workflow end to end with the people who do it, and agree a fixed scope and price.'],
     ['Build on your systems', 'The agent or automation is built in your accounts, tested on real cases and reviewed with your team.'],
     ['Live, measured, maintained', 'It goes live with a person in reach, we measure the result, and Impleko keeps it running and improving.'],
@@ -56,7 +56,7 @@ export const fde = {
     ['What is the difference between a forward deployed engineer and an AI consultant?', 'An AI consultant who only advises writes a plan and hands it to someone else to build. A forward deployed engineer writes the plan and builds it, inside your business, and stays until it works. Sarmed does both: AI consulting to choose what to automate, and forward deployed engineering to build it.'],
     ['Can a small business hire a forward deployed engineer?', 'Yes. Large AI companies use forward deployed engineers for big enterprise customers, but the same way of working fits a small or service business: one engineer who learns your workflow and builds the automation, without a full-time technical hire.'],
     ['What does a forward deployed AI engineer build?', 'For service businesses, usually AI voice agents and receptionists, SMS and WhatsApp agents, website chatbots, CRM and GoHighLevel automations, Claude agents connected to company tools through MCP, and internal tools that remove repeated admin.'],
-    ['How much does it cost to hire a forward deployed AI engineer?', 'With Impleko, each build is scoped and priced before work starts, after a free discovery call. Software and AI usage costs are passed through at cost.'],
+    ['How much does it cost to hire a forward deployed AI engineer?', 'With Impleko, the first step is a $50, 30-minute strategy call, with a full audit for $200 more if you want one. Each build is then scoped and priced as a fixed project before work starts. Software and AI usage costs are passed through at cost.'],
     ['How long does a forward deployed AI engineer engagement take?', 'The first workflow is usually live within a few weeks. Larger rollouts are done one workflow at a time, each measured before the next one starts.'],
     ['Which platforms do you work on?', 'Mostly GoHighLevel and Claude, plus n8n, Retell AI, Vapi, OpenAI, Salesforce, Airtable, Zapier and Twilio. The platform is chosen for the job, and where a client already has a system that works, we build on it.'],
     ['Do you work on site?', 'The work is mostly remote: screen shares with the team, access to your systems, and calls with the people who do the work. Impleko works with US clients and covers US business hours.'],

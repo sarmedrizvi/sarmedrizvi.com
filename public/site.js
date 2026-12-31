@@ -462,3 +462,14 @@ document.querySelectorAll('[data-yt]').forEach(btn => btn.addEventListener('clic
   f.allowFullscreen = true;
   btn.classList.add('is-on'); btn.replaceChildren(f);
 }));
+
+// Contra "Hire me" buttons: load Contra's SDK once, only when a button comes near the screen.
+{
+  const btns = document.querySelectorAll('.contra-hire-me-button');
+  if (btns.length) {
+    let loaded = false;
+    const load = () => { if (loaded) return; loaded = true; const s = document.createElement('script'); s.async = true; s.charset = 'utf-8'; s.src = 'https://contra.com/static/embed/sdk.js'; document.body.appendChild(s); };
+    const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { load(); io.disconnect(); } }, { rootMargin: '600px' });
+    btns.forEach(b => io.observe(b));
+  }
+}

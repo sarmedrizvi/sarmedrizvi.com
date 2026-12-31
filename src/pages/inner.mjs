@@ -1,4 +1,4 @@
-import { esc, arrow } from '../lib.mjs';
+import { esc, arrow, contraBtn } from '../lib.mjs';
 import { page, breadcrumbs } from '../layout.mjs';
 import { site, person, org, services, work, agents, tools } from '../content/site.mjs';
 import { voiceCard, smsCard, pipelineCard, ragCard, caseCard } from '../ui.mjs';
@@ -235,7 +235,7 @@ export function about() {
       ${crumbs(trail)}
       <h1 id="hero-h" class="about-h1"><span class="about-h1__k"><span>AI consultant</span><span class="about-h1__dot"> · </span><span>Forward deployed AI engineer</span><span class="about-h1__dot"> · </span><span>Co-founder of Impleko</span></span><span class="about-h1__n">Sarmed</span></h1>
       <p class="t-lead">I help businesses optimize how they operate: we find the repeated work across the business and automate as much of it as we can, then keep it running. Clinics, insurers, law firms, real estate teams and agencies, mostly.</p>
-      <div class="btn-row"><a class="btn btn--primary" ${book}>${site.primaryAction}${arrow}</a></div>
+      <div class="btn-row"><a class="btn btn--primary" ${book}>${site.primaryAction}${arrow}</a>${contraBtn()}</div>
     </div>
     <div class="span-4 start-9"><div class="about__photo"><img src="/img/sarmed-rizvi.jpg" alt="Sarmed Rizvi" width="1000" height="1000"></div></div>
   </div>
@@ -367,6 +367,7 @@ export function bookPage() {
         <li>The call is $50. A full audit is $200 extra, only if you want one</li>
       </ul>
       <p class="t-small muted">Prefer email? <a class="link" href="mailto:${person.email}">${person.email}</a></p>
+      <div class="stack-3"><p class="t-small muted">Prefer to hire through Contra?</p>${contraBtn()}</div>
     </div>
     <div class="span-6 start-7 book-frame">
       <iframe src="${site.bookForm}" title="Booking form: pick a time for a strategy call with Sarmed Rizvi" loading="eager"></iframe>
@@ -506,7 +507,7 @@ export function fdePage() {
 </section>
 <section class="section" id="how" aria-labelledby="how-h">
   <div class="wrap grid grid--top">
-    <div class="span-5 stack-4"><h2 id="how-h">How an engagement runs</h2><div class="btn-row"><a class="btn btn--primary" ${book}>Start with a call${arrow}</a></div></div>
+    <div class="span-5 stack-4"><h2 id="how-h">How an engagement runs</h2><div class="btn-row"><a class="btn btn--primary" ${book}>Start with a call${arrow}</a>${contraBtn()}</div></div>
     <ol class="how-rows span-6 start-7">
       ${fde.steps.map(([h, p]) => `<li><h3>${esc(h)}</h3><p>${esc(p)}</p></li>`).join('\n      ')}
     </ol>

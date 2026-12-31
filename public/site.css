@@ -1375,3 +1375,8 @@ a.hx-me { text-decoration: none; color: inherit; cursor: pointer; perspective: 9
 @media (max-width: 1023px) { .intro-v .span-4, .intro-v .span-8 { grid-column: 1 / -1; } .intro-v__media { margin-top: var(--s-5, 24px); } }
 .intro-v { border-top: 1px solid rgba(255,255,255,.08); background: radial-gradient(60% 80% at 75% 60%, rgba(224,53,43,.14), transparent 70%), #050505; }
 @media (max-width: 600px) { .yt__play { width: 56px; height: 56px; margin: -28px 0 0 -28px; box-shadow: 0 0 0 7px rgba(224,53,43,.22); } }
+
+/* Contra "Hire me" button */
+.contra-hire { display: inline-flex; align-items: center; min-height: 44px; }
+.footer .contra-hire { margin-top: var(--s-3, 12px); }
+.contra-hire img { height: 44px; width: auto; display: block; }
