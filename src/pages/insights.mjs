@@ -53,7 +53,8 @@ export function loadLegacy(dir) {
   if (!fs.existsSync(dir)) return [];
   return fs.readdirSync(dir).filter(f => f.endsWith('.md')).map(f => {
     const { meta, md } = parse(path.join(dir, f));
-    const d = new Date(meta.date);
+    // Read as UTC, so the date is the same whatever timezone the build runs in.
+    const d = new Date(/^\d{4}-\d\d-\d\d/.test(meta.date) ? meta.date : `${meta.date} UTC`);
     return {
       slug: f.replace(/\.md$/, ''), title: meta.title, description: meta.description, image: meta.image, category: meta.category,
       date: isNaN(d) ? '2024-11-01' : d.toISOString().slice(0, 10), md, kind: 'legacy', path: `/blog/${f.replace(/\.md$/, '')}/`,

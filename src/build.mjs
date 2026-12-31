@@ -90,7 +90,8 @@ const known = await fetch(`${site.url}/lastmod.json`, { signal: AbortSignal.time
   .then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
   .catch(e => { console.warn(`live lastmod.json not available (${e.message}), using the seed`); return seed; });
 for (const p of pages) {
-  const prev = known[p.path];
+  // The seed's dates come from git history, so they win while the page still matches them.
+  const prev = seed[p.path]?.hash === p.hash ? seed[p.path] : known[p.path];
   // New pages use their own date (an article's publish date); changed pages get today's.
   if (prev) p.lastmod = prev.hash === p.hash ? prev.date : today;
 }
