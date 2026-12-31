@@ -10,10 +10,10 @@
  */
 export const profiles = [
   ['https://www.linkedin.com/in/sarmedrizvi', 'LinkedIn'],
-  ['TODO_UPWORK', 'Upwork'],
+  ['https://www.upwork.com/freelancers/~018d7b998b451419af', 'Upwork'],
   ['https://github.com/sarmedrizvi', 'GitHub'],
-  ['TODO_X', 'X'],
-  ['TODO_INSTAGRAM', 'Instagram'],
+  ['https://x.com/aiwithsarmed', 'X'],
+  ['https://www.instagram.com/aiwithsarmed/', 'Instagram'],
   ['https://contra.com/sarmedai', 'Contra'],
 ];
 export const liveProfiles = profiles.filter(([url]) => !url.startsWith('TODO_'));
